@@ -7,8 +7,8 @@
 
 #### What I'm Building
 - **[Zelyr](https://github.com/Rutytoi220/Zelyr)** — Local-first AI agent orchestration framework with modular tool execution and offline-capable inference.
-- **[spotless-arms](https://github.com/Rutytoi220/spotless-arms)** & **[spotless-latent-engine](https://github.com/Rutytoi220/spotless-latent-engine)** — Vision-Language-Action (VLA) Linux GUI control and continuous latent-space reasoning experiments.
-- **[pane](https://github.com/Rutytoi220/pane)** & **[stoat-tui](https://github.com/Rutytoi220/stoat-tui)** — Zero-daemon retained-mode X11 remote desktop over SSH stdio and a terminal client with voice/screen sharing, written in Rust.
+- **[spotless-arms](https://github.com/Rutytoi220/spotless-arms)** — Vision-Language-Action (VLA) Linux GUI control and continuous latent-space reasoning experiments.
+- **[pane](https://github.com/Rutytoi220/pane)** — Zero-daemon retained-mode X11 remote desktop over SSH stdio and a terminal client with voice/screen sharing, written in Rust.
 - **[netreach](https://github.com/Rutytoi220/netreach)** — Neural engine for deep attack-path reachability and lateral movement analysis across network graphs.
 - **[eposctl](https://github.com/Rutytoi220/eposctl)** — Linux CLI, TUI, and Waybar integration for EPOS hardware over HID.
 
